@@ -44,9 +44,9 @@ futures-util = { version = "0.3", default-features = false, features = ["sink", 
 getrandom = "0.3"
 
 # ui
-egui = "0.37"
-eframe = { version = "0.37", default-features = false }
-egui_kittest = "0.37"
+egui = "0.38"
+eframe = { version = "0.38", default-features = false }
+egui_kittest = "0.38"
 
 [workspace.lints.rust]
 unsafe_code = "forbid"
